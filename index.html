@@ -4403,6 +4403,79 @@ html.site-s body #legacy{padding:16px 22px!important}
 .tagline em{font-style:normal;color:#0071BE;font-weight:600}
 :root[data-theme="dark"] .tagline em{color:#7DB8F0}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .tagline em{color:#7DB8F0}}
+/* ════════ 디테일 정리 (2026-12-22) ════════ */
+/* 제목 앞 점 : 모든 제목에서 점-글자 간격 10px, 점은 글자 가운데 높이 */
+html.site-s[data-theme="light"] body h2.sect,html.site-s[data-theme="light"] body #detail h2{display:inline-flex!important;align-items:center!important;column-gap:0!important;line-height:1.2!important}
+html.site-s[data-theme="light"] body .ptitle{align-items:center!important;column-gap:12px!important;line-height:1.2!important}
+html.site-s[data-theme="light"] body h2.sect::before,html.site-s[data-theme="light"] body #detail h2::before,html.site-s[data-theme="light"] body .ptitle::before,html.site-s[data-theme="light"] body .panel .ptitle::before,html.site-s[data-theme="light"] body .ptitle.nt::before{
+  flex:none!important;width:8px!important;height:8px!important;margin:0 10px 0 0!important;vertical-align:0!important;
+  position:relative!important;top:auto!important;transform:translateY(.04em)!important;align-self:center!important}
+html.site-s[data-theme="light"] body .ptitle::before,html.site-s[data-theme="light"] body .panel .ptitle::before,html.site-s[data-theme="light"] body .ptitle.nt::before{margin-right:-2px!important}
+/* 제목 크기 : 칸 제목은 모두 22px, 맨 위 영역 제목은 26px */
+html.site-s[data-theme="light"] body .ptitle,html.site-s[data-theme="light"] body .panel h2.sect,html.site-s[data-theme="light"] body .mapbox h2.sect{font-size:22px!important;font-weight:800!important;letter-spacing:-.035em!important}
+html.site-s[data-theme="light"] body #socsec h2.sect{font-size:26px!important;font-weight:800!important;letter-spacing:-.035em!important}
+html.site-s[data-theme="light"] body .ptitle .hwin,html.site-s[data-theme="light"] body .ptitle .pn{font-size:14px!important;font-weight:500!important;color:var(--t-slate)!important;letter-spacing:-.01em}
+/* 주간 동행 네 칸 : 왼쪽 정렬로 아이콘 위치를 한 줄에 맞춤, 아이콘은 모두 주황 */
+html.site-s[data-theme="light"] body .hpanel .hsum.big b.hs,html.site-s[data-theme="light"] body .hpanel .hsum.big b.hs.k{justify-content:flex-start!important;align-items:center!important;
+  gap:14px!important;padding:16px 20px!important;text-align:left!important}
+html.site-s[data-theme="light"] body .hpanel .hsum .hico{flex:none!important;width:40px!important;height:40px!important;margin:0!important;display:grid!important;place-items:center!important}
+html.site-s[data-theme="light"] body .hpanel .hsum .hico svg{width:19px!important;height:19px!important}
+html.site-s[data-theme="light"] body .hpanel .hsum .hico,html.site-s[data-theme="light"] body .hpanel .hsum .hico *,html.site-s[data-theme="light"] body .hpanel .hsum.big b.hs.k .hico,html.site-s[data-theme="light"] body .hpanel .hsum.big b.hs.k .hico *{color:var(--t-or)!important}
+html.site-s[data-theme="light"] body .hpanel .hsum .hsx{display:flex!important;flex-direction:column!important;align-items:flex-start!important;gap:2px!important;text-align:left!important}
+html.site-s[data-theme="light"] body .hpanel .hsum .hsx i{font-size:24px!important;line-height:1.15!important;font-weight:800!important}
+html.site-s[data-theme="light"] body .hpanel .hsum .hsx span{font-size:13px!important;line-height:1.3!important;color:var(--t-slate)!important;font-weight:500!important}
+@media (prefers-color-scheme: light){
+/* 제목 앞 점 : 모든 제목에서 점-글자 간격 10px, 점은 글자 가운데 높이 */
+html.site-s:not([data-theme]) body h2.sect,html.site-s:not([data-theme]) body #detail h2{display:inline-flex!important;align-items:center!important;column-gap:0!important;line-height:1.2!important}
+html.site-s:not([data-theme]) body .ptitle{align-items:center!important;column-gap:12px!important;line-height:1.2!important}
+html.site-s:not([data-theme]) body h2.sect::before,html.site-s:not([data-theme]) body #detail h2::before,html.site-s:not([data-theme]) body .ptitle::before,html.site-s:not([data-theme]) body .panel .ptitle::before,html.site-s:not([data-theme]) body .ptitle.nt::before{
+  flex:none!important;width:8px!important;height:8px!important;margin:0 10px 0 0!important;vertical-align:0!important;
+  position:relative!important;top:auto!important;transform:translateY(.04em)!important;align-self:center!important}
+html.site-s:not([data-theme]) body .ptitle::before,html.site-s:not([data-theme]) body .panel .ptitle::before,html.site-s:not([data-theme]) body .ptitle.nt::before{margin-right:-2px!important}
+/* 제목 크기 : 칸 제목은 모두 22px, 맨 위 영역 제목은 26px */
+html.site-s:not([data-theme]) body .ptitle,html.site-s:not([data-theme]) body .panel h2.sect,html.site-s:not([data-theme]) body .mapbox h2.sect{font-size:22px!important;font-weight:800!important;letter-spacing:-.035em!important}
+html.site-s:not([data-theme]) body #socsec h2.sect{font-size:26px!important;font-weight:800!important;letter-spacing:-.035em!important}
+html.site-s:not([data-theme]) body .ptitle .hwin,html.site-s:not([data-theme]) body .ptitle .pn{font-size:14px!important;font-weight:500!important;color:var(--t-slate)!important;letter-spacing:-.01em}
+/* 주간 동행 네 칸 : 왼쪽 정렬로 아이콘 위치를 한 줄에 맞춤, 아이콘은 모두 주황 */
+html.site-s:not([data-theme]) body .hpanel .hsum.big b.hs,html.site-s:not([data-theme]) body .hpanel .hsum.big b.hs.k{justify-content:flex-start!important;align-items:center!important;
+  gap:14px!important;padding:16px 20px!important;text-align:left!important}
+html.site-s:not([data-theme]) body .hpanel .hsum .hico{flex:none!important;width:40px!important;height:40px!important;margin:0!important;display:grid!important;place-items:center!important}
+html.site-s:not([data-theme]) body .hpanel .hsum .hico svg{width:19px!important;height:19px!important}
+html.site-s:not([data-theme]) body .hpanel .hsum .hico,html.site-s:not([data-theme]) body .hpanel .hsum .hico *,html.site-s:not([data-theme]) body .hpanel .hsum.big b.hs.k .hico,html.site-s:not([data-theme]) body .hpanel .hsum.big b.hs.k .hico *{color:var(--t-or)!important}
+html.site-s:not([data-theme]) body .hpanel .hsum .hsx{display:flex!important;flex-direction:column!important;align-items:flex-start!important;gap:2px!important;text-align:left!important}
+html.site-s:not([data-theme]) body .hpanel .hsum .hsx i{font-size:24px!important;line-height:1.15!important;font-weight:800!important}
+html.site-s:not([data-theme]) body .hpanel .hsum .hsx span{font-size:13px!important;line-height:1.3!important;color:var(--t-slate)!important;font-weight:500!important}
+}
+html.site-s[data-theme="light"] body .ptitle::after{background:var(--t-line)!important;height:1px!important;opacity:1!important}
+@media (prefers-color-scheme: light){
+html.site-s:not([data-theme]) body .ptitle::after{background:var(--t-line)!important;height:1px!important;opacity:1!important}
+}
+/* 칸 안 왼쪽 기준선 통일 (2026-12-22) : 제목 · 표 · 기사 모두 칸 안쪽 여백 선에서 시작 */
+html.site-s[data-theme="light"] body .ptitle{padding-left:0!important;margin-left:0!important}
+html.site-s[data-theme="light"] body #elist .ehd,html.site-s[data-theme="light"] body #elist .erow{margin-left:-12px!important;margin-right:-12px!important;padding-left:12px!important;padding-right:12px!important;
+  width:calc(100% + 24px)!important;box-sizing:border-box!important}
+html.site-s[data-theme="light"] body #elist{overflow-x:hidden}
+html.site-s[data-theme="light"] body #elist .erow.on,html.site-s[data-theme="light"] body #elist .erow:hover{border-radius:8px}
+html.site-s[data-theme="light"] body #elist .erow.on{border-left:0!important;box-shadow:inset 3px 0 0 var(--t-or)!important}
+html.site-s[data-theme="light"] body a.hrow{margin-left:-12px!important;margin-right:-12px!important;padding-left:12px!important;padding-right:12px!important;border-radius:8px!important}
+html.site-s[data-theme="light"] body #feed{column-gap:28px!important}
+html.site-s[data-theme="light"] body #feed .card{padding-left:0!important;padding-right:0!important}
+html.site-s[data-theme="light"] body #feed .card:hover{background:none!important}
+html.site-s[data-theme="light"] body #feed .card:hover h3 a{color:var(--t-or)!important}
+@media (prefers-color-scheme: light){
+/* 칸 안 왼쪽 기준선 통일 (2026-12-22) : 제목 · 표 · 기사 모두 칸 안쪽 여백 선에서 시작 */
+html.site-s:not([data-theme]) body .ptitle{padding-left:0!important;margin-left:0!important}
+html.site-s:not([data-theme]) body #elist .ehd,html.site-s:not([data-theme]) body #elist .erow{margin-left:-12px!important;margin-right:-12px!important;padding-left:12px!important;padding-right:12px!important;
+  width:calc(100% + 24px)!important;box-sizing:border-box!important}
+html.site-s:not([data-theme]) body #elist{overflow-x:hidden}
+html.site-s:not([data-theme]) body #elist .erow.on,html.site-s:not([data-theme]) body #elist .erow:hover{border-radius:8px}
+html.site-s:not([data-theme]) body #elist .erow.on{border-left:0!important;box-shadow:inset 3px 0 0 var(--t-or)!important}
+html.site-s:not([data-theme]) body a.hrow{margin-left:-12px!important;margin-right:-12px!important;padding-left:12px!important;padding-right:12px!important;border-radius:8px!important}
+html.site-s:not([data-theme]) body #feed{column-gap:28px!important}
+html.site-s:not([data-theme]) body #feed .card{padding-left:0!important;padding-right:0!important}
+html.site-s:not([data-theme]) body #feed .card:hover{background:none!important}
+html.site-s:not([data-theme]) body #feed .card:hover h3 a{color:var(--t-or)!important}
+}
 </style>
 </head>
 <body>
